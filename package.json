@@ -1,0 +1,9 @@
+{
+  "name": "orbitrio-website",
+  "version": "1.0.0",
+  "description": "Orbitrio marketing landing page",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Static site — no build step'"
+  }
+}
